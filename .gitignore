@@ -1,0 +1,5 @@
+# Don't commit secrets!
+*.key
+*.pem
+.env
+.aws/credentials
